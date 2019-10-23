@@ -33,7 +33,7 @@
   background: -moz-linear-gradient( 0deg, rgb(136,143,255) 0%, rgb(206,144,255) 100%);
   background: -webkit-linear-gradient( 0deg, rgb(136,143,255) 0%, rgb(206,144,255) 100%);
   background: -ms-linear-gradient( 0deg, rgb(136,143,255) 0%, rgb(206,144,255) 100%);
-	-webkit-background-clip: text;
+	--webkit-background-clip: text;
 	-webkit-text-fill-color: transparent;
 }
 
@@ -47,7 +47,7 @@
   background: -moz-linear-gradient( 0deg, rgb(244,61,106) 0%, rgb(245,116,221) 100%);
   background: -webkit-linear-gradient( 0deg, rgb(244,61,106) 0%, rgb(245,116,221) 100%);
   background: -ms-linear-gradient( 0deg, rgb(244,61,106) 0%, rgb(245,116,221) 100%);
-	-webkit-background-clip: text;
+	--webkit-background-clip: text;
 	-webkit-text-fill-color: transparent;
 }
 
@@ -630,7 +630,7 @@
 //--------- start blog Area -------------//
 
 .blog-area{
-
+	display: inherit;
 }
 
 .single-blog{
@@ -1013,7 +1013,7 @@
 .about-generic-area {
 	background: $white;
 	.border-top-generic {
-
+		display: inherit;
 	}
 	p {
 		margin-bottom: 20px;
