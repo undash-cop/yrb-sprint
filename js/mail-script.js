@@ -10,21 +10,27 @@
             e.preventDefault(); // prevent default form submit
 
             $.ajax({
-                url: 'mail.php', // form action url
+                url: 'https://docs.google.com/forms/d/e/1FAIpQLSd4Fj2z2YFdGMuc52YVxgUadx_zyFbEVeglFMRszfQzgvkD2w/formResponse', // form action url
                 type: 'POST', // form submit method get/post
                 dataType: 'html', // request type html/json/xml
                 data: form.serialize(), // serialize form data
                 beforeSend: function() {
                     alert.fadeOut();
+                    $(".alert-msg").addClass("show");
                     submit.html('Sending....'); // change submit button text
                 },
                 success: function(data) {
+                    console.log(data)
                     alert.html(data).fadeIn(); // fade in response data
                     form.trigger('reset'); // reset form
+                    $(".alert-msg").removeClass("show");
                     submit.attr("style", "display: none !important");; // reset submit button text
                 },
                 error: function(e) {
                     console.log(e)
+                    form.trigger('reset'); // reset form
+                    $(".alert-msg").removeClass("show");
+                    submit.attr("style", "display: none !important");; // reset submit button text
                 }
             });
         });
