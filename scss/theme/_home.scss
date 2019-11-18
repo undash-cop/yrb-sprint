@@ -112,7 +112,7 @@
 //--------- Start Banner Area -------------//
 
 .banner-area {
-	background:url(../img/banner-bg.jpg) center;
+	background:url(../images/banner-bg.jpg) center;
 	background-size:cover;
 	.fullscreen{
 		@media(max-width:767px){
@@ -230,7 +230,7 @@
 	    right: 0;
 	    width: 48%;
 	    height: 100%;
-	    background: url(../img/about-img.jpg) no-repeat center center/cover;
+	    background: url(../images/about-img.jpg) no-repeat center center/cover;
 	    z-index: 1;
 	    @media(max-width:991px){
 			display:none;
@@ -281,7 +281,7 @@
 //--------- Start discount-section Area -------------//
 
 .discount-section-area{
-	background:url(../img/discount-bg.jpg) center;
+	background:url(../images/discount-bg.jpg) center;
 	background-size:cover;
 	.overlay-bg{
 		@extend .p2-gradient-bg;
@@ -518,7 +518,7 @@
 	}
 
 	.feedback-right{
-		background:url(../img/video-bg.jpg) center;
+		background:url(../images/video-bg.jpg) center;
 		background-size:cover;
 		padding:130px 0;
 		.play-btn{
