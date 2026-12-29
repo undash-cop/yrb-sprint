@@ -1,0 +1,36 @@
+# YRB Service Centre website
+
+Static website for YRB Service Centre in Hoskote, Bangalore.
+
+Live host used by the current site: https://yrb-services.undash-cop.com/
+
+## Run locally
+
+```bash
+python3 -m http.server 8080
+```
+
+Open http://localhost:8080/.
+
+## Enquiry form
+
+The contact page form is the public enquiry form.
+
+Until an external platform is connected, submissions are captured with **Netlify Forms**. The form name is `enquiry`. After this site is deployed on Netlify, submissions appear in the Netlify Forms dashboard for that site. Netlify Forms does not receive posts from a local static server.
+
+### Connect an external platform later
+
+Edit `js/enquiry-config.js`:
+
+1. Set `endpoint` to the platform HTTPS URL.
+2. Leave `endpoint` as `null` to keep using Netlify Forms.
+3. The browser sends JSON: `name`, `phone`, `email`, `service`, `message`, `page`.
+4. A 2xx response shows the success message. Any other result shows the failure message and keeps the form usable.
+
+Do not put secret API keys in `enquiry-config.js`. Browser code is public. If the platform needs a secret, terminate that on the platform or on a server the owner controls.
+
+The form shows a success state after a accepted submission and a failure state if validation fails or the request does not succeed. Phone and email stay available if the form cannot send.
+
+## Publish
+
+Netlify publishes the repository root. This project does not need a Node build. `NODE_VERSION` is kept for the existing Netlify setting.
