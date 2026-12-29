@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" role="img" aria-hidden="true">
+  <rect width="480" height="280" fill="#10263a"/>
+  <rect x="42" y="58" width="118" height="164" rx="14" fill="#1d4563"/>
+  <rect x="176" y="38" width="128" height="184" rx="14" fill="#0b6e99"/>
+  <rect x="320" y="78" width="118" height="144" rx="14" fill="#1d4563"/>
+  <g fill="#d7eef8">
+    <rect x="62" y="82" width="28" height="18" rx="3"/>
+    <rect x="102" y="82" width="28" height="18" rx="3"/>
+    <rect x="62" y="114" width="28" height="18" rx="3"/>
+    <rect x="102" y="114" width="28" height="18" rx="3"/>
+    <rect x="62" y="146" width="28" height="18" rx="3"/>
+    <rect x="102" y="146" width="28" height="18" rx="3"/>
+    <rect x="198" y="62" width="32" height="20" rx="3"/>
+    <rect x="246" y="62" width="32" height="20" rx="3"/>
+    <rect x="198" y="96" width="32" height="20" rx="3"/>
+    <rect x="246" y="96" width="32" height="20" rx="3"/>
+    <rect x="198" y="130" width="32" height="20" rx="3"/>
+    <rect x="246" y="130" width="32" height="20" rx="3"/>
+    <rect x="198" y="164" width="32" height="20" rx="3"/>
+    <rect x="246" y="164" width="32" height="20" rx="3"/>
+    <rect x="340" y="102" width="28" height="18" rx="3"/>
+    <rect x="380" y="102" width="28" height="18" rx="3"/>
+    <rect x="340" y="134" width="28" height="18" rx="3"/>
+    <rect x="380" y="134" width="28" height="18" rx="3"/>
+    <rect x="340" y="166" width="28" height="18" rx="3"/>
+    <rect x="380" y="166" width="28" height="18" rx="3"/>
+  </g>
+</svg>

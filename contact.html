@@ -45,7 +45,7 @@
       <div class="wrap">
         <p class="eyebrow">Contact</p>
         <h1>Contact YRB Service Centre</h1>
-        <p>Call, email, or send an enquiry. Monday to Saturday 10:00 AM–8:30 PM. Sunday 10:00 AM–5:00 PM.</p>
+        <p>Call, email, or send an enquiry for a personal repair, an organisation request, or work arranged with an IT company. Monday to Saturday 10:00 AM–8:30 PM. Sunday 10:00 AM–5:00 PM.</p>
       </div>
     </section>
 
@@ -76,7 +76,7 @@
         </div>
         <div class="panel">
           <h2>Send an enquiry</h2>
-          <p class="form-note">Include the device and the problem. The service centre will reply by phone or email.</p>
+          <p class="form-note">Include the device and the problem. Organisations and IT companies can add the organisation name. The service centre will reply by phone or email.</p>
           <form class="form" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-enquiry-form novalidate>
             <input type="hidden" name="form-name" value="enquiry">
             <p class="hp">
@@ -84,6 +84,9 @@
             </p>
             <label>Name
               <input name="name" type="text" autocomplete="name">
+            </label>
+            <label>Organisation <span class="form-note">(optional)</span>
+              <input name="organisation" type="text" autocomplete="organization">
             </label>
             <label>Phone
               <input name="phone" type="tel" autocomplete="tel">
