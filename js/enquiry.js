@@ -15,6 +15,8 @@
     status.classList.toggle("status-success", kind === "success");
     status.classList.toggle("status-error", kind === "error");
     status.setAttribute("role", kind === "error" ? "alert" : "status");
+    status.scrollIntoView({ block: "center", behavior: "smooth" });
+    status.focus({ preventScroll: true });
   }
 
   function clearStatus(form) {

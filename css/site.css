@@ -313,6 +313,8 @@ summary:focus-visible {
 
 .status.is-visible { display: block; }
 
+.status:focus { outline: 3px solid var(--focus); outline-offset: 2px; }
+
 .status-success { background: #e8f7ef; color: var(--ok); border: 1px solid #b7e0c8; }
 
 .status-error { background: #fff1f3; color: var(--bad); border: 1px solid #f3c0cc; }
@@ -360,7 +362,7 @@ summary:focus-visible {
 
 .site-footer li + li { margin-top: 6px; }
 
-.fineprint { margin: 24px 0 0; color: #b7c3d4; font-size: 0.92rem; }
+.fineprint { margin: 24px auto 0; color: #b7c3d4; font-size: 0.92rem; }
 
 .mobile-bar {
   display: none;
