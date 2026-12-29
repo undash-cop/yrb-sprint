@@ -39,9 +39,8 @@ Netlify publishes the repository root. This project does not need a Node build. 
 
 The logo and favicon are the supplied YRB marks. The logo file still reads “YRB Services”.
 
-The previous stock photos (`banner-img.png`, `o1.jpg`, `o2.jpg`, `o3.jpg`, `o4.jpg`) were template images, not photographs of this service centre. They have been replaced with designed illustrations:
+The previous stock photos (`banner-img.png`, `o1.jpg`, `o2.jpg`, `o3.jpg`, `o4.jpg`) were template images, not photographs of this service centre. The pages now show one placeholder illustration, `images/hero-bench.svg`, on the home page. The other designed illustrations remain in `images/` and are not shown, so the layout stays quieter:
 
-- `images/hero-bench.svg`
 - `images/audience-individual.svg`
 - `images/audience-organisation.svg`
 - `images/service-chip.svg`
@@ -49,4 +48,4 @@ The previous stock photos (`banner-img.png`, `o1.jpg`, `o2.jpg`, `o3.jpg`, `o4.j
 - `images/service-keyboard.svg`
 - `images/service-display.svg`
 
-Those illustrations are placeholders. Replace them with photographs of the Hoskote service centre, the bench, and completed work when the owner supplies them. Do not present the illustrations as photos of the premises or staff.
+These illustrations are placeholders. Replace the hero illustration with a photograph of the Hoskote service centre when the owner supplies one. Do not present the illustrations as photos of the premises or staff.
