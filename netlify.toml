@@ -3,3 +3,68 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/feedback"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/feedback.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/blog-home"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/blog-home.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/blog-single"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/blog-single.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/elements"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/elements.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/RepairDoc"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/RepairDoc/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/repairdoc"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/repairdoc/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/mail.php"
+  to = "/contact.html"
+  status = 301
