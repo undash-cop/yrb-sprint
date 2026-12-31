@@ -598,7 +598,18 @@ html.reduce-motion .giant { visibility: hidden; }
 }
 
 @media (max-width: 900px) {
-  html { scroll-padding-bottom: calc(var(--bar) + 18px); }
+  html {
+    height: 100%;
+    overflow: hidden;
+    scroll-padding-bottom: 16px;
+  }
+  body {
+    height: calc(100dvh - var(--bar) - env(safe-area-inset-bottom, 0px));
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding-bottom: 28px;
+  }
   .brand-name { font-size: 0.78rem; }
   .split, .audience-grid, .contact-grid, .foot-grid, .service-row { grid-template-columns: 1fr; }
   .service-row .btn { grid-column: 1; grid-row: auto; justify-self: start; }
@@ -628,7 +639,7 @@ html.reduce-motion .giant { visibility: hidden; }
     bottom: auto;
     transform: none;
     width: auto;
-    margin: 10px 16px calc(var(--bar) + 20px);
+    margin: 10px 16px 20px;
   }
   .lock-card {
     position: relative;
@@ -641,15 +652,15 @@ html.reduce-motion .giant { visibility: hidden; }
   .hero.is-locked .service-rail { display: none; }
   .hero.is-locked {
     min-height: auto;
-    padding-bottom: calc(var(--bar) + 12px);
+    padding-bottom: 16px;
   }
   .lock-card .hero-actions { margin-bottom: 4px; }
   .service-grid, .visit-grid,   .form-grid { grid-template-columns: 1fr; }
   .form input, .form select, .form textarea, .form button, .form label {
-    scroll-margin-bottom: calc(var(--bar) + 36px);
+    scroll-margin-bottom: 24px;
   }
   .band { padding: 48px 16px; }
-  #enquiry { padding-bottom: calc(48px + var(--bar)); }
+  #enquiry { padding-bottom: 48px; }
   .mobile-bar {
     display: flex;
     gap: 10px;
@@ -663,16 +674,17 @@ html.reduce-motion .giant { visibility: hidden; }
     border-top: 1px solid var(--line);
   }
   .mobile-bar .btn { flex: 1; }
-  body { padding-bottom: calc(var(--bar) + 36px + env(safe-area-inset-bottom)); }
-  #services { padding-bottom: calc(56px + var(--bar)); }
+  #services { padding-bottom: 56px; }
   .service-grid li { scroll-margin-top: calc(var(--header) + 12px); }
-  .service-grid li:last-child { scroll-margin-bottom: calc(var(--bar) + 24px); }
-  .chip { scroll-margin-bottom: calc(var(--bar) + 16px); }
-  .foot { padding-bottom: calc(28px + var(--bar)); }
+  .service-grid li:last-child { scroll-margin-bottom: 24px; }
+  .chip { scroll-margin-bottom: 16px; }
+  .foot { padding-bottom: 28px; }
   .call-top { padding: 8px 12px; font-size: 0.86rem; }
 }
 
 @media (max-width: 520px) {
+  .page-hero { padding: 24px 16px 14px; }
+  .band { padding-top: 36px; padding-bottom: 36px; }
   .top { padding: 0 14px; height: 68px; gap: 8px; }
   .brand-plate img { height: 34px; }
   .brand-name { display: none; }
@@ -685,7 +697,7 @@ html.reduce-motion .giant { visibility: hidden; }
   .hero-copy .lead { font-size: 0.86rem; margin-bottom: 8px; line-height: 1.35; }
   .hero-copy .btn { min-height: 40px; }
   .chip { padding: 6px 9px; font-size: 0.82rem; }
-  .service-rail { margin: 6px 12px calc(var(--bar) + 20px); padding: 8px 10px 10px; }
+  .service-rail { margin: 6px 12px 20px; padding: 8px 10px 10px; }
   .rail-label { margin-bottom: 6px; }
 }
 

@@ -335,12 +335,16 @@ function bindUi(api) {
     const stageRect = anchor.getBoundingClientRect();
     const cardRect = card.getBoundingClientRect();
     const topLimit = headerH + 8;
-    const bottomLimit = window.innerHeight - bar - 12;
+    const scroller = document.body.scrollHeight > document.body.clientHeight + 2 ? document.body : null;
+    const viewBottom = scroller ? scroller.getBoundingClientRect().bottom : window.innerHeight - bar;
+    const bottomLimit = viewBottom - 12;
     const stageVisible = stageRect.bottom > topLimit + 80 && stageRect.top < bottomLimit - 40;
     const cardVisible = cardRect.top >= topLimit - 4 && cardRect.bottom <= bottomLimit + 4;
     if (stageVisible && cardVisible) return;
-    const top = stageRect.top + window.scrollY - topLimit;
-    window.scrollTo({ top: Math.max(0, top), behavior: "auto" });
+    const scrollY = scroller ? scroller.scrollTop : window.scrollY;
+    const top = stageRect.top + scrollY - topLimit;
+    if (scroller) scroller.scrollTo({ top: Math.max(0, top), behavior: "auto" });
+    else window.scrollTo({ top: Math.max(0, top), behavior: "auto" });
   }
 
   function shut() {
