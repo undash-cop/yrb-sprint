@@ -70,7 +70,17 @@
     });
   }
 
+  function preselect(form) {
+    var wanted = new URLSearchParams(window.location.search).get("service");
+    var select = form.querySelector("[name=service]");
+    if (!wanted || !select) return;
+    Array.prototype.forEach.call(select.options, function (opt) {
+      if (opt.value === wanted || opt.textContent === wanted) select.value = opt.value || wanted;
+    });
+  }
+
   forms.forEach(function (form) {
+    preselect(form);
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       clearStatus(form);

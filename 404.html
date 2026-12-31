@@ -1,51 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN" class="no-js">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | YRB Service Centre</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="images/fav.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/site.css">
+  <script>
+    document.documentElement.classList.remove("no-js");
+    document.documentElement.classList.add("js");
+    try {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("reduce-motion");
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-bar">
-      <a class="brand" href="index.html">
-        <img src="images/logo.png" alt="YRB Service Centre logo">
-        <span>YRB Service Centre</span>
-      </a>
-      <div class="header-contact">
-        <a href="tel:+919739586645">+91 9739586645</a>
-        <a href="mailto:yrbserviceshsk@gmail.com">yrbserviceshsk@gmail.com</a>
-      </div>
-      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="brand" href="index.html">
+      <span class="brand-plate">
+        <img src="images/logo.png" width="120" height="48" alt="">
+      </span>
+      <span class="brand-name">YRB Service Centre</span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" data-nav aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="call-top" href="tel:+919739586645">Call +91 9739586645</a>
   </header>
-  <main id="main" class="section">
-    <div class="wrap">
-      <h1>Page not found</h1>
-      <p>That page is not part of the YRB Service Centre website.</p>
-      <p><a class="btn btn-primary" href="index.html">Back to the home page</a></p>
+
+  <main id="main" class="band notfound">
+    <p class="kicker">404</p>
+    <h1>Page not found</h1>
+    <p class="section-lead">That page is not part of the YRB Service Centre website.</p>
+    <div class="scan-strip" aria-hidden="true"><span></span></div>
+    <div class="hero-actions" style="margin-top: 22px;">
+      <a class="btn btn-amber" href="index.html">Back to the home page</a>
+      <a class="btn btn-ghost" href="tel:+919739586645">Call +91 9739586645</a>
     </div>
   </main>
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
+
+  <footer class="foot">
+    <div class="foot-grid">
       <div>
         <h2>YRB Service Centre</h2>
-        <p>Laptop and desktop service centre on Kammavarinagara Road, Hoskote.</p>
+        <p>Laptop and desktop service centre on Kammavarinagara Road, Hoskote, Bangalore.</p>
       </div>
       <div>
         <h2>Visit</h2>
@@ -67,10 +74,12 @@
       </div>
     </div>
   </footer>
+
   <div class="mobile-bar">
-    <a href="tel:+919739586645">Call</a>
-    <a class="email" href="mailto:yrbserviceshsk@gmail.com">Email</a>
+    <a class="btn btn-amber" href="tel:+919739586645">Call</a>
+    <a class="btn btn-ghost" href="contact.html">Enquire</a>
   </div>
+
   <script src="js/site.js"></script>
 </body>
 </html>

@@ -12,6 +12,8 @@ python3 -m http.server 8080
 
 Open http://localhost:8080/.
 
+The pages are Home, About, Services, Contact, and 404. There is no build step.
+
 ## Enquiry form
 
 The contact page form is the public enquiry form.
@@ -37,8 +39,10 @@ Netlify publishes the repository root. This project does not need a Node build. 
 
 Old leftover URLs (`/blog-home`, `/feedback`, `/elements`, `/RepairDoc`, `/mail.php`) redirect to the home page or the contact page.
 
-## Images
+## Images and libraries
 
 The logo and favicon are the supplied YRB marks. The logo file still reads “YRB Services”.
 
-`images/hero-bench.svg` is a placeholder illustration. Replace it with a photograph of the Hoskote service centre when the owner supplies one. Do not present the illustration as a photo of the premises or staff.
+The laptop on the bench is drawn in the page with Three.js. Three.js is stored in `vendor/` under its MIT licence. Unbounded, Outfit, and IBM Plex Mono are stored in `fonts/` under the SIL Open Font License.
+
+If WebGL is missing, or the visitor prefers reduced motion, the page shows a static bench and the same services and contact details.

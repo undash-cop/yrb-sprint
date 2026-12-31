@@ -1,127 +1,182 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN" class="no-js">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Services at YRB Service Centre</title>
+  <title>Services at YRB Service Centre in Hoskote</title>
   <meta name="description" content="Chip-level repair, preventive maintenance, keyboard repair, display repair, laptop and desktop service, IT products, and AMC support at YRB Service Centre in Hoskote.">
-  <link rel="canonical" href="https://yrb-services.undash-cop.com/services">
+  <link rel="canonical" href="https://yrb-services.undash-cop.com/services.html">
   <link rel="icon" href="images/fav.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/site.css">
+  <script>
+    document.documentElement.classList.remove("no-js");
+    document.documentElement.classList.add("js");
+    try {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("reduce-motion");
+      }
+    } catch (e) {}
+  </script>
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.js" } }
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="utility">
-    <div class="wrap">
-      <span>Monday to Saturday 10:00 AM–8:30 PM. Sunday 10:00 AM–5:00 PM.</span>
-      <span>Kammavarinagara Road, Hoskote, Bangalore</span>
-    </div>
-  </div>
-  <header class="site-header">
-    <div class="wrap header-bar">
-      <a class="brand" href="index.html">
-        <img src="images/logo.png" alt="YRB Service Centre logo">
-        <span>YRB Service Centre</span>
-      </a>
-      <div class="header-contact">
-        <a href="tel:+919739586645">+91 9739586645</a>
-        <a href="mailto:yrbserviceshsk@gmail.com">yrbserviceshsk@gmail.com</a>
-      </div>
-      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="services.html" aria-current="page">Services</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="brand" href="index.html">
+      <span class="brand-plate">
+        <img src="images/logo.png" width="120" height="48" alt="">
+      </span>
+      <span class="brand-name">YRB Service Centre</span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" data-nav aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html" aria-current="page">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="call-top" href="tel:+919739586645">Call +91 9739586645</a>
   </header>
 
   <main id="main">
-    <section class="page-hero">
-      <div class="wrap">
-        <p class="kicker">Services</p>
-        <h1>Services at YRB Service Centre</h1>
-        <p>Laptop and desktop repair, IT product supply, and AMC support for individuals, organisations, and IT companies. Call or send an enquiry with the device and the problem.</p>
+    <section class="hero hero-compact" aria-labelledby="hero-title">
+      <div class="hero-stage" id="hero-stage">
+        <p class="giant" aria-hidden="true">SCAN</p>
+        <canvas id="bench" width="1280" height="720" aria-hidden="true"></canvas>
+        <div class="static-bench" id="static-bench">
+          <svg viewBox="0 0 640 420" role="img" aria-label="Laptop on a service bench">
+            <defs>
+              <linearGradient id="g-scan" x1="0" x2="1">
+                <stop offset="0" stop-color="#ffb020" stop-opacity="0"/>
+                <stop offset="0.5" stop-color="#ffb020"/>
+                <stop offset="1" stop-color="#ffb020" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect x="40" y="318" width="560" height="28" rx="6" fill="#1a2228"/>
+            <rect x="168" y="58" width="304" height="196" rx="10" fill="#8b97a3" stroke="#c5d0d8" stroke-width="3"/>
+            <rect x="184" y="74" width="272" height="164" rx="4" fill="#0b1c18"/>
+            <text x="200" y="118" fill="#c6f25a" font-size="28" font-family="sans-serif" font-weight="700">YRB</text>
+            <text x="200" y="142" fill="#d5dee4" font-size="14" font-family="sans-serif">Service Centre</text>
+            <rect x="156" y="254" width="328" height="64" rx="8" fill="#9aa6b0" stroke="#d5dee4" stroke-width="2"/>
+            <rect x="176" y="266" width="288" height="28" rx="3" fill="#1c242c"/>
+            <rect x="268" y="298" width="104" height="12" rx="3" fill="#151c22"/>
+            <rect x="318" y="46" width="10" height="280" fill="url(#g-scan)"/>
+          </svg>
+        </div>
       </div>
-    </section>
 
-    <section class="section" data-reveal>
-      <div class="wrap">
-        <div class="service-list">
-          <article class="service-row">
-            <span class="num">01</span>
-            <h2>Chip-level repair</h2>
-            <p>Motherboard and chip-level repair for laptops when the fault is on the board.</p>
-          </article>
-          <article class="service-row">
-            <span class="num">02</span>
-            <h2>Preventive maintenance</h2>
-            <p>Protective and preventive service for laptops and desktops.</p>
-          </article>
-          <article class="service-row">
-            <span class="num">03</span>
-            <h2>Keyboard repair</h2>
-            <p>Keyboard diagnosis and repair when keys fail, stick, or stop responding.</p>
-          </article>
-          <article class="service-row">
-            <span class="num">04</span>
-            <h2>Display repair</h2>
-            <p>Display repair for no picture, lines, blur, colour problems, and brightness faults.</p>
-          </article>
-          <article class="service-row">
-            <span class="num">05</span>
-            <h2>Laptop and desktop service</h2>
-            <p>Multi-brand service support for laptops and desktops, including Dell, Compaq, Lenovo, Samsung, HP, IBM, Asus, Wipro, Toshiba, and Acer.</p>
-          </article>
-          <article class="service-row">
-            <span class="num">06</span>
-            <h2>IT products and AMC</h2>
-            <p>IT product supply, and service support on an annual maintenance contract for individuals and organisations. IT companies can arrange this support in cooperation with YRB Service Centre.</p>
-          </article>
+      <div class="lock-card" id="lock-card" hidden>
+        <p class="lock-kicker">Service</p>
+        <h2 id="lock-title">Display repair</h2>
+        <p id="lock-copy">Laptop screens that are cracked, dim, or no longer showing a clear picture.</p>
+        <div class="hero-actions">
+          <a class="btn btn-amber" href="tel:+919739586645">Call +91 9739586645</a>
+          <a class="btn btn-ghost" id="lock-enquiry" href="contact.html">Send an enquiry</a>
+        </div>
+        <button class="lock-close" type="button" id="lock-close">Back to the bench</button>
+      </div>
+
+      <div class="hero-copy">
+        <p class="kicker">Services</p>
+        <h1 id="hero-title">Choose a service.</h1>
+        <p class="lead">Choose a service, then call the service centre or send an enquiry.</p>
+        <div class="hero-actions">
+          <a class="btn btn-amber" href="tel:+919739586645">Call the service centre</a>
+          <a class="btn btn-ghost" href="contact.html">Send an enquiry</a>
+        </div>
+      </div>
+
+      <div class="service-rail" id="service-rail">
+        <p class="rail-label">Services</p>
+        <div class="rail-list">
+          <button type="button" class="chip" data-service="chip">Chip-level repair</button>
+          <button type="button" class="chip" data-service="preventive">Preventive maintenance</button>
+          <button type="button" class="chip" data-service="keyboard">Keyboard repair</button>
+          <button type="button" class="chip" data-service="display">Display repair</button>
+          <button type="button" class="chip" data-service="machine">Laptop and desktop service</button>
+          <button type="button" class="chip" data-service="products">IT products</button>
+          <button type="button" class="chip" data-service="amc">AMC support</button>
         </div>
       </div>
     </section>
 
-    <section class="section section-panel" data-reveal>
-      <div class="wrap">
-        <p class="kicker">Multi-brand service</p>
-        <h2>Brands serviced at YRB Service Centre</h2>
-        <p class="lede">YRB Service Centre provides multi-brand service support for these laptop and desktop brands.</p>
-        <ul class="brand-list">
-          <li>Dell</li>
-          <li>Compaq</li>
-          <li>Lenovo</li>
-          <li>Samsung</li>
-          <li>HP</li>
-          <li>IBM</li>
-          <li>Asus</li>
-          <li>Wipro</li>
-          <li>Toshiba</li>
-          <li>Acer</li>
-        </ul>
+    <section class="band" id="service-list">
+      <p class="kicker">What we take on</p>
+      <h2>Laptop and desktop service in Hoskote</h2>
+      <p class="section-lead">These are the services at YRB Service Centre. Choose one to see it on the bench, then call or send an enquiry.</p>
+      <div class="service-list">
+        <article class="service-row">
+          <h3>Chip-level repair</h3>
+          <p>Board-level work on laptops and desktops that need more than a part swap.</p>
+          <button class="btn btn-ghost" type="button" data-lock="chip">Show on the bench</button>
+        </article>
+        <article class="service-row">
+          <h3>Preventive maintenance</h3>
+          <p>Cleaning and checks that help a machine stay in regular use.</p>
+          <button class="btn btn-ghost" type="button" data-lock="preventive">Show on the bench</button>
+        </article>
+        <article class="service-row">
+          <h3>Keyboard repair</h3>
+          <p>Keys that stick, fail, or need replacing on a laptop keyboard.</p>
+          <button class="btn btn-ghost" type="button" data-lock="keyboard">Show on the bench</button>
+        </article>
+        <article class="service-row">
+          <h3>Display repair</h3>
+          <p>Laptop screens that are cracked, dim, or no longer showing a clear picture.</p>
+          <button class="btn btn-ghost" type="button" data-lock="display">Show on the bench</button>
+        </article>
+        <article class="service-row">
+          <h3>Laptop and desktop service</h3>
+          <p>General service for laptops and desktop computers used at home or at work.</p>
+          <button class="btn btn-ghost" type="button" data-lock="machine">Show on the bench</button>
+        </article>
+        <article class="service-row">
+          <h3>IT products</h3>
+          <p>IT products supplied through the service centre. Call for what is available.</p>
+          <button class="btn btn-ghost" type="button" data-lock="products">Show on the bench</button>
+        </article>
+        <article class="service-row">
+          <h3>AMC support</h3>
+          <p>AMC support for organisations and IT companies.</p>
+          <button class="btn btn-ghost" type="button" data-lock="amc">Show on the bench</button>
+        </article>
       </div>
     </section>
 
-    <section class="section" data-reveal>
-      <div class="wrap">
-        <h2>20% seasonal discount</h2>
-        <p class="lede">Ask YRB Service Centre about the current 20% seasonal discount when you call or send an enquiry. No end date is published.</p>
-        <a class="btn btn-primary" href="contact.html">Send an enquiry</a>
-      </div>
+    <section class="band brands">
+      <p class="kicker">Machines we work on</p>
+      <h2>Multi-brand laptop and desktop service</h2>
+      <p class="section-lead">YRB Service Centre works on these laptop and desktop brands.</p>
+      <ul class="brand-list">
+        <li>Dell</li>
+        <li>Compaq</li>
+        <li>Lenovo</li>
+        <li>Samsung</li>
+        <li>HP</li>
+        <li>IBM</li>
+        <li>Asus</li>
+        <li>Wipro</li>
+        <li>Toshiba</li>
+        <li>Acer</li>
+      </ul>
+    </section>
+
+    <section class="band offer">
+      <p class="kicker">Seasonal offer</p>
+      <h2>20% seasonal discount</h2>
+      <p>Ask about the 20% seasonal discount when you call or send an enquiry.</p>
+      <p><a class="btn btn-amber" href="contact.html">Send an enquiry</a></p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
+  <footer class="foot">
+    <div class="foot-grid">
       <div>
         <h2>YRB Service Centre</h2>
-        <p>Laptop and desktop service centre on Kammavarinagara Road, Hoskote. Trading name of YASHWANTH RAGHUNATH BHARATHI.</p>
+        <p>Laptop and desktop service centre on Kammavarinagara Road, Hoskote, Bangalore.</p>
       </div>
       <div>
         <h2>Visit</h2>
@@ -142,15 +197,14 @@
         </ul>
       </div>
     </div>
-    <div class="wrap fineprint">
-      <p>© <span data-year></span> YRB Service Centre. Website by <a href="https://undash-cop.com">Undash-cop Private Limited</a>.</p>
-    </div>
   </footer>
 
   <div class="mobile-bar">
-    <a href="tel:+919739586645">Call</a>
-    <a class="email" href="mailto:yrbserviceshsk@gmail.com">Email</a>
+    <a class="btn btn-amber" href="tel:+919739586645">Call</a>
+    <a class="btn btn-ghost" href="contact.html">Enquire</a>
   </div>
+
   <script src="js/site.js"></script>
+  <script type="module" src="js/scan.js"></script>
 </body>
 </html>
