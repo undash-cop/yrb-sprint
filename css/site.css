@@ -205,7 +205,7 @@ html.is-live .giant { visibility: visible; }
 .hero-copy {
   position: relative;
   z-index: 3;
-  width: min(420px, calc(100% - 40px));
+  width: min(500px, calc(100% - 40px));
   margin: 28px 0 0 28px;
   padding: 22px 22px 24px;
   background: var(--glass);
@@ -409,19 +409,41 @@ h3 { margin: 0 0 8px; font-size: 1.05rem; }
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 12px;
   padding: 10px 12px;
+  scroll-margin-top: calc(var(--header) + 18px);
+  scroll-margin-bottom: 28px;
 }
 .form input:focus, .form select:focus, .form textarea:focus {
   outline: 2px solid var(--amber);
   outline-offset: 1px;
 }
+.form input[aria-invalid="true"],
+.form select[aria-invalid="true"],
+.form textarea[aria-invalid="true"] {
+  border-color: #ff8d7a;
+}
+.field-error {
+  margin: 0;
+  color: #ff8d7a;
+  font-size: 0.88rem;
+}
+.field-error[hidden] { display: none; }
 .opt { color: var(--muted); font-weight: 400; }
 .hp { position: absolute; left: -9999px; height: 0; overflow: hidden; }
 .form-status,
 .status { min-height: 1.4em; color: var(--lime); }
 .form-status.is-error,
 .status-error { color: #ff8d7a; }
-.status-success { color: var(--lime); }
+.status-success {
+  color: #d7f7a4;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid rgba(198, 242, 90, 0.35);
+  border-radius: 12px;
+  background: rgba(198, 242, 90, 0.08);
+}
 .status:focus { outline: none; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.map-note { color: #d5dee4; max-width: 62ch; }
 
 .page-hero {
   position: relative;
@@ -568,10 +590,10 @@ html.reduce-motion .giant { visibility: hidden; }
   .giant { visibility: hidden !important; }
   .scan-strip span { animation: none; left: 36%; }
 }
-#services, #visit, #enquiry, #offer, #brands { scroll-margin-top: calc(var(--header) + 18px); }
+#services, #visit, #enquiry, #offer, #brands, #map, #service-list { scroll-margin-top: calc(var(--header) + 18px); }
 
 @media (max-width: 1180px) and (min-width: 901px) {
-  .hero-copy { width: min(340px, calc(100% - 48px)); }
+  .hero-copy { width: min(400px, calc(100% - 48px)); }
   .hero-copy h1 { font-size: 2.6rem; }
   .lock-card { bottom: 188px; width: min(300px, calc(100% - 48px)); }
   .giant { right: 48px; top: 12px; font-size: 2.5rem; }

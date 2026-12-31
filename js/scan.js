@@ -4,37 +4,37 @@ import { RoundedBoxGeometry } from "../vendor/RoundedBoxGeometry.js";
 const SERVICES = {
   chip: {
     title: "Chip-level repair",
-    copy: "Board-level work on laptops and desktops brought to the Hoskote service centre.",
+    copy: "Board-level repair for a laptop or desktop. Tell the service centre the brand and what the machine is doing.",
     region: "board"
   },
   preventive: {
     title: "Preventive maintenance",
-    copy: "Cleaning and checks for machines in regular use at home or at work.",
+    copy: "Cleaning and checks for a laptop or desktop that is still in regular use. Describe the machine when you call or write.",
     region: "vents"
   },
   keyboard: {
     title: "Keyboard repair",
-    copy: "Laptop keys that stick, fail, or need replacing.",
+    copy: "Laptop keys that stick, fail, or need replacing. Mention which keys and the laptop brand if you know it.",
     region: "keyboard"
   },
   display: {
     title: "Display repair",
-    copy: "Laptop screens that are cracked, dim, or no longer showing a clear picture.",
+    copy: "Laptop screens that are cracked, dim, or no longer showing a clear picture. Say whether the glass is damaged or the picture is missing.",
     region: "display"
   },
   machine: {
     title: "Laptop and desktop service",
-    copy: "General service for laptops and desktop computers.",
+    copy: "General service for laptops and desktop computers used at home or at work. Describe the problem and the brand.",
     region: "chassis"
   },
   products: {
     title: "IT products",
-    copy: "IT products supplied through the service centre. Call for what is available.",
+    copy: "IT products supplied through the service centre. Call or send an enquiry to ask what is available.",
     region: "products"
   },
   amc: {
     title: "AMC support",
-    copy: "AMC support for organisations and IT companies.",
+    copy: "AMC support for organisations and IT companies, covering repair, maintenance, laptop and desktop service, and IT products.",
     region: "chassis"
   }
 };

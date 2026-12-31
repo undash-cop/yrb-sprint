@@ -43,7 +43,7 @@
       <div class="wrap">
         <p class="kicker">About</p>
         <h1>About YRB Service Centre</h1>
-        <p>YRB Service Centre is a laptop and desktop service centre on Kammavarinagara Road, Hoskote. Home users, organisations, and IT companies bring machines in for repair, maintenance, IT products, and AMC support.</p>
+        <p>YRB Service Centre is a laptop and desktop service centre on Kammavarinagara Road, Hoskote. Home users, organisations, and IT companies can ask about repair, maintenance, IT products, and AMC support.</p>
         <div class="scan-strip" aria-hidden="true"><span></span></div>
       </div>
     </section>
@@ -54,7 +54,7 @@
           <p class="kicker">The service centre</p>
           <h2>Repair and service in Hoskote</h2>
           <p class="section-lead">YRB Service Centre works on laptops and desktops. The work includes chip-level repair, preventive maintenance, keyboard repair, display repair, and general laptop and desktop service.</p>
-          <p class="section-lead">The service centre also supplies IT products and provides AMC support for organisations and IT companies. Call or send an enquiry with the machine and what you need.</p>
+          <p class="section-lead">The service centre also supplies IT products and provides AMC support for organisations and IT companies. Call, email, or send an enquiry with the machine and what you need.</p>
           <p class="brand-row">Dell · Compaq · Lenovo · Samsung · HP · IBM · Asus · Wipro · Toshiba · Acer</p>
         </div>
         <div class="panel">
@@ -63,32 +63,70 @@
           <p>Monday to Saturday, 10:00 AM–8:30 PM<br>Sunday, 10:00 AM–5:00 PM</p>
           <p><a href="tel:+919739586645">+91 9739586645</a><br>
           <a href="mailto:yrbserviceshsk@gmail.com">yrbserviceshsk@gmail.com</a></p>
-          <p><a class="btn btn-amber" href="tel:+919739586645">Call the service centre</a></p>
+          <div class="contact-actions">
+            <a class="btn btn-amber" href="tel:+919739586645">Call the service centre</a>
+            <a class="btn btn-ghost" href="mailto:yrbserviceshsk@gmail.com">Email the service centre</a>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="band">
-      <p class="kicker">Who we see</p>
+      <p class="kicker">Customers</p>
       <h2>Home users, organisations, and IT companies</h2>
       <div class="audience-grid">
         <article class="panel">
           <h3>Home users</h3>
-          <p>Bring a personal laptop or desktop to the Hoskote service centre for repair, maintenance, or general service.</p>
+          <p>Bring a personal laptop or desktop for repair, maintenance, or general service. Call or send an enquiry with the brand and what the machine is doing.</p>
         </article>
         <article class="panel">
           <h3>Organisations</h3>
-          <p>Organisations can ask about repair, IT products, and AMC support. Include the organisation name when you send an enquiry.</p>
+          <p>Organisations can ask about repair, laptop and desktop service, IT products, and AMC support. Include the organisation name when you send an enquiry.</p>
         </article>
         <article class="panel">
           <h3>IT companies</h3>
-          <p>IT companies can arrange repair, product supply, and AMC support with YRB Service Centre.</p>
+          <p>IT companies can arrange repair, laptop and desktop service, IT products, and AMC support with YRB Service Centre. Include the company name and the machines involved.</p>
         </article>
       </div>
-      <div class="hero-actions" style="margin-top: 22px;">
-        <a class="btn btn-amber" href="services.html">Choose a service</a>
-        <a class="btn btn-ghost" href="contact.html">Send an enquiry</a>
+    </section>
+
+    <section class="band enquiry" id="enquiry">
+      <p class="kicker">Enquiry</p>
+      <h2>Send an enquiry</h2>
+      <p class="section-lead">Call, email, or send the form. Include the machine and the service you need.</p>
+      <div class="contact-actions">
+        <a class="btn btn-amber" href="tel:+919739586645">Call +91 9739586645</a>
+        <a class="btn btn-ghost" href="mailto:yrbserviceshsk@gmail.com">Email yrbserviceshsk@gmail.com</a>
+        <a class="btn btn-ghost" href="services.html">See the services</a>
       </div>
+      <form class="form" name="enquiry" method="POST" data-enquiry-form data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="enquiry">
+        <div class="form-grid">
+          <label>Name <input name="name" type="text" autocomplete="name" required aria-describedby="about-error-name"><span class="field-error" id="about-error-name" data-error-for="name" hidden></span></label>
+          <label><span class="label-text">Organisation <span class="opt">(optional)</span></span> <input name="organisation" type="text" autocomplete="organization"></label>
+          <label>Phone <input name="phone" type="tel" autocomplete="tel" required aria-describedby="about-error-phone"><span class="field-error" id="about-error-phone" data-error-for="phone" hidden></span></label>
+          <label>Email <input name="email" type="email" autocomplete="email" required aria-describedby="about-error-email"><span class="field-error" id="about-error-email" data-error-for="email" hidden></span></label>
+          <label class="full">Service
+            <select name="service" required aria-describedby="about-error-service">
+              <option value="">Choose a service</option>
+              <option>Chip-level repair</option>
+              <option>Preventive maintenance</option>
+              <option>Keyboard repair</option>
+              <option>Display repair</option>
+              <option>Laptop and desktop service</option>
+              <option>IT products</option>
+              <option>AMC support</option>
+            </select>
+            <span class="field-error" id="about-error-service" data-error-for="service" hidden></span>
+          </label>
+          <label class="full">Message <textarea name="message" rows="4" required aria-describedby="about-error-message"></textarea><span class="field-error" id="about-error-message" data-error-for="message" hidden></span></label>
+        </div>
+        <p class="hp">
+          <label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+        </p>
+        <button class="btn btn-amber" type="submit">Send enquiry</button>
+        <p class="status" data-enquiry-status tabindex="-1"></p>
+      </form>
     </section>
   </main>
 
@@ -96,7 +134,7 @@
     <div class="foot-grid">
       <div>
         <h2>YRB Service Centre</h2>
-        <p>Laptop and desktop service centre on Kammavarinagara Road, Hoskote, Bangalore.</p>
+        <p>Kammavarinagara Road, Hoskote, Bangalore, Karnataka, IN - 562114</p>
       </div>
       <div>
         <h2>Visit</h2>
@@ -121,9 +159,11 @@
 
   <div class="mobile-bar">
     <a class="btn btn-amber" href="tel:+919739586645">Call</a>
-    <a class="btn btn-ghost" href="contact.html">Enquire</a>
+    <a class="btn btn-ghost" href="#enquiry">Enquire</a>
   </div>
 
+  <script src="js/enquiry-config.js"></script>
+  <script src="js/enquiry.js"></script>
   <script src="js/site.js"></script>
 </body>
 </html>

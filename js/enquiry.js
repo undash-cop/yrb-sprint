@@ -14,7 +14,7 @@
     status.classList.toggle("status-success", kind === "success");
     status.classList.toggle("status-error", kind === "error");
     status.setAttribute("role", kind === "error" ? "alert" : "status");
-    status.focus({ preventScroll: true });
+    status.focus({ preventScroll: kind === "error" });
   }
 
   function clearStatus(form) {
@@ -22,6 +22,30 @@
     if (!status) return;
     status.textContent = "";
     status.classList.remove("is-visible", "status-success", "status-error");
+  }
+
+  function fieldError(form, name) {
+    return form.querySelector('[data-error-for="' + name + '"]');
+  }
+
+  function clearFieldErrors(form) {
+    form.querySelectorAll("[data-error-for]").forEach(function (node) {
+      node.textContent = "";
+      node.hidden = true;
+    });
+    form.querySelectorAll("[aria-invalid]").forEach(function (field) {
+      field.removeAttribute("aria-invalid");
+    });
+  }
+
+  function showFieldError(form, name, message) {
+    var field = form.querySelector("[name='" + name + "']");
+    var error = fieldError(form, name);
+    if (field) field.setAttribute("aria-invalid", "true");
+    if (error) {
+      error.hidden = false;
+      error.textContent = message;
+    }
   }
 
   function payloadFrom(form) {
@@ -37,15 +61,36 @@
     };
   }
 
-  function validate(payload) {
-    if (!payload.name) return "Enter your name.";
-    if (!payload.phone) return "Enter a phone number we can call.";
-    if (!/^[0-9+\-\s()]{8,20}$/.test(payload.phone)) return "Enter a valid phone number.";
-    if (!payload.email) return "Enter your email address.";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) return "Enter a valid email address.";
-    if (!payload.service) return "Choose the service you need.";
-    if (!payload.message) return "Describe the problem or request.";
-    return "";
+  function validate(form, payload) {
+    var first = "";
+    clearFieldErrors(form);
+    if (!payload.name) {
+      showFieldError(form, "name", "Enter your name.");
+      first = first || "name";
+    }
+    if (!payload.phone) {
+      showFieldError(form, "phone", "Enter a phone number we can call.");
+      first = first || "phone";
+    } else if (!/^[0-9+\-\s()]{8,20}$/.test(payload.phone)) {
+      showFieldError(form, "phone", "Enter a valid phone number.");
+      first = first || "phone";
+    }
+    if (!payload.email) {
+      showFieldError(form, "email", "Enter your email address.");
+      first = first || "email";
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
+      showFieldError(form, "email", "Enter a valid email address.");
+      first = first || "email";
+    }
+    if (!payload.service) {
+      showFieldError(form, "service", "Choose the service you need.");
+      first = first || "service";
+    }
+    if (!payload.message) {
+      showFieldError(form, "message", "Describe the machine and what you need.");
+      first = first || "message";
+    }
+    return first;
   }
 
   function encodeNetlify(form) {
@@ -81,20 +126,36 @@
 
   forms.forEach(function (form) {
     preselect(form);
+    form.addEventListener("input", function (event) {
+      var name = event.target && event.target.name;
+      if (!name) return;
+      var error = fieldError(form, name);
+      if (error) {
+        error.textContent = "";
+        error.hidden = true;
+      }
+      event.target.removeAttribute("aria-invalid");
+    });
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       clearStatus(form);
 
       var payload = payloadFrom(form);
-      var problem = validate(payload);
+      var problem = validate(form, payload);
       if (problem) {
-        setStatus(form, "error", problem);
+        setStatus(form, "error", "Check the highlighted fields, then send the enquiry again.");
+        var field = form.querySelector("[name='" + problem + "']");
+        if (field) {
+          field.focus();
+          field.scrollIntoView({ block: "center", behavior: "auto" });
+        }
         return;
       }
 
       var honeypot = form.querySelector("[name='bot-field']");
       if (honeypot && honeypot.value) {
         form.reset();
+        clearFieldErrors(form);
         setStatus(form, "success", "Enquiry sent. YRB Service Centre will reply by phone or email.");
         return;
       }
@@ -110,7 +171,8 @@
         .then(function (response) {
           if (!response.ok) throw new Error("Request failed");
           form.reset();
-          setStatus(form, "success", "Enquiry sent. YRB Service Centre will reply by phone or email.");
+          clearFieldErrors(form);
+          setStatus(form, "success", "Enquiry sent. YRB Service Centre will reply by phone or email. You can also call +91 9739586645 or email yrbserviceshsk@gmail.com.");
         })
         .catch(function () {
           setStatus(form, "error", "The enquiry could not be sent. Call +91 9739586645 or email yrbserviceshsk@gmail.com.");

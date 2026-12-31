@@ -58,7 +58,10 @@
             <li><strong>Email</strong><br><a href="mailto:yrbserviceshsk@gmail.com">yrbserviceshsk@gmail.com</a></li>
             <li><strong>Hours</strong><br>Monday to Saturday, 10:00 AM–8:30 PM<br>Sunday, 10:00 AM–5:00 PM</li>
           </ul>
-          <a class="btn btn-amber" href="tel:+919739586645">Call +91 9739586645</a>
+          <div class="contact-actions">
+            <a class="btn btn-amber" href="tel:+919739586645">Call +91 9739586645</a>
+            <a class="btn btn-ghost" href="mailto:yrbserviceshsk@gmail.com">Email the service centre</a>
+          </div>
         </div>
         <div>
           <h2>Send an enquiry</h2>
@@ -66,12 +69,12 @@
           <form class="form" name="enquiry" method="POST" data-enquiry-form data-netlify="true" netlify-honeypot="bot-field" novalidate>
             <input type="hidden" name="form-name" value="enquiry">
             <div class="form-grid">
-              <label>Name <input name="name" type="text" autocomplete="name" required></label>
+              <label>Name <input name="name" type="text" autocomplete="name" required aria-describedby="contact-error-name"><span class="field-error" id="contact-error-name" data-error-for="name" hidden></span></label>
               <label><span class="label-text">Organisation <span class="opt">(optional)</span></span> <input name="organisation" type="text" autocomplete="organization"></label>
-              <label>Phone <input name="phone" type="tel" autocomplete="tel" required></label>
-              <label>Email <input name="email" type="email" autocomplete="email" required></label>
+              <label>Phone <input name="phone" type="tel" autocomplete="tel" required aria-describedby="contact-error-phone"><span class="field-error" id="contact-error-phone" data-error-for="phone" hidden></span></label>
+              <label>Email <input name="email" type="email" autocomplete="email" required aria-describedby="contact-error-email"><span class="field-error" id="contact-error-email" data-error-for="email" hidden></span></label>
               <label class="full">Service
-                <select name="service" required>
+                <select name="service" required aria-describedby="contact-error-service">
                   <option value="">Choose a service</option>
                   <option>Chip-level repair</option>
                   <option>Preventive maintenance</option>
@@ -81,8 +84,9 @@
                   <option>IT products</option>
                   <option>AMC support</option>
                 </select>
+                <span class="field-error" id="contact-error-service" data-error-for="service" hidden></span>
               </label>
-              <label class="full">Message <textarea name="message" rows="4" required></textarea></label>
+              <label class="full">Message <textarea name="message" rows="4" required aria-describedby="contact-error-message"></textarea><span class="field-error" id="contact-error-message" data-error-for="message" hidden></span></label>
             </div>
             <p class="hp">
               <label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label>
@@ -94,10 +98,12 @@
       </div>
     </section>
 
-    <section class="band">
+    <section class="band" id="map">
       <p class="kicker">Map</p>
       <h2>Find the service centre</h2>
-      <iframe class="map" title="Map of YRB Service Centre in Hoskote" src="https://maps.google.com/maps?q=YRB%20Services%20Hoskote&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <p class="map-note">YRB Service Centre is on Kammavarinagara Road, Hoskote, Bangalore, Karnataka, IN - 562114. Monday to Saturday, 10:00 AM–8:30 PM. Sunday, 10:00 AM–5:00 PM.</p>
+      <iframe class="map" title="Map of Kammavarinagara Road, Hoskote" src="https://maps.google.com/maps?q=Kammavarinagara%20Road%2C%20Hoskote%2C%20Bangalore%2C%20Karnataka%20562114&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <p class="map-note"><a href="https://www.google.com/maps/search/?api=1&amp;query=Kammavarinagara+Road%2C+Hoskote%2C+Bangalore%2C+Karnataka+562114">Open the map for Kammavarinagara Road, Hoskote</a></p>
     </section>
   </main>
 
@@ -105,7 +111,7 @@
     <div class="foot-grid">
       <div>
         <h2>YRB Service Centre</h2>
-        <p>Laptop and desktop service centre on Kammavarinagara Road, Hoskote, Bangalore.</p>
+        <p>Kammavarinagara Road, Hoskote, Bangalore, Karnataka, IN - 562114</p>
       </div>
       <div>
         <h2>Visit</h2>
@@ -130,7 +136,7 @@
 
   <div class="mobile-bar">
     <a class="btn btn-amber" href="tel:+919739586645">Call</a>
-    <a class="btn btn-ghost" href="contact.html#enquiry">Enquire</a>
+    <a class="btn btn-ghost" href="#enquiry">Enquire</a>
   </div>
 
   <script src="js/enquiry-config.js"></script>
