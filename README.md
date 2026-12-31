@@ -12,6 +12,8 @@ python3 -m http.server 8080
 
 Open http://localhost:8080/.
 
+The pages are Home, About, Services, Contact, and 404. There is no build step.
+
 ## Enquiry form
 
 The contact page form is the public enquiry form.
@@ -29,23 +31,18 @@ Edit `js/enquiry-config.js`:
 
 Do not put secret API keys in `enquiry-config.js`. Browser code is public. If the platform needs a secret, terminate that on the platform or on a server the owner controls.
 
-The form shows a success state after a accepted submission and a failure state if validation fails or the request does not succeed. Phone and email stay available if the form cannot send.
+The form shows a success state after an accepted submission and a failure state if validation fails or the request does not succeed. Phone and email stay available if the form cannot send.
 
 ## Publish
 
 Netlify publishes the repository root. This project does not need a Node build. `NODE_VERSION` is kept for the existing Netlify setting.
 
-## Images
+Old leftover URLs (`/blog-home`, `/feedback`, `/elements`, `/RepairDoc`, `/mail.php`) redirect to the home page or the contact page.
+
+## Images and libraries
 
 The logo and favicon are the supplied YRB marks. The logo file still reads “YRB Services”.
 
-The previous stock photos (`banner-img.png`, `o1.jpg`, `o2.jpg`, `o3.jpg`, `o4.jpg`) were template images, not photographs of this service centre. The pages now show one placeholder illustration, `images/hero-bench.svg`, on the home page. The other designed illustrations remain in `images/` and are not shown, so the layout stays quieter:
+The laptop on the bench is drawn in the page with Three.js. Three.js is stored in `vendor/` under its MIT licence. Unbounded, Outfit, and IBM Plex Mono are stored in `fonts/` under the SIL Open Font License.
 
-- `images/audience-individual.svg`
-- `images/audience-organisation.svg`
-- `images/service-chip.svg`
-- `images/service-maintain.svg`
-- `images/service-keyboard.svg`
-- `images/service-display.svg`
-
-These illustrations are placeholders. Replace the hero illustration with a photograph of the Hoskote service centre when the owner supplies one. Do not present the illustrations as photos of the premises or staff.
+If WebGL is missing, or the visitor prefers reduced motion, the page shows a static bench and the same services and contact details.
