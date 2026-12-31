@@ -631,6 +631,7 @@ html.reduce-motion .giant { visibility: hidden; }
     overflow-x: hidden;
     overflow-y: auto;
     padding-bottom: 28px;
+    scroll-padding-bottom: 16px;
   }
   .brand-name { font-size: 0.78rem; }
   .split, .audience-grid, .contact-grid, .foot-grid, .service-row { grid-template-columns: 1fr; }
@@ -712,14 +713,14 @@ html.reduce-motion .giant { visibility: hidden; }
   .brand-name { display: none; }
   h1 { font-size: 2.15rem; }
   .call-top { font-size: 0.78rem; padding: 8px 10px; }
-  .hero-stage { height: 24vh; min-height: 168px; max-height: 196px; }
+  .hero-stage { height: 18vh; min-height: 140px; max-height: 156px; }
   .hero.is-locked .hero-stage { height: 32vh; min-height: 210px; max-height: 260px; }
   .hero-copy { margin: 6px 12px 0; padding: 10px 12px 12px; }
   .hero-copy h1 { font-size: 1.55rem; margin-bottom: 6px; }
   .hero-copy .lead { font-size: 0.86rem; margin-bottom: 8px; line-height: 1.35; }
   .hero-copy .btn { min-height: 40px; }
   .chip { padding: 6px 9px; font-size: 0.82rem; }
-  .service-rail { margin: 6px 12px 20px; padding: 8px 10px 10px; }
+  .service-rail { margin: 6px 12px 28px; padding: 8px 10px 10px; }
   .rail-label { margin-bottom: 6px; }
 }
 
