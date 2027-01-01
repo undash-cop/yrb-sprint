@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://yrb-services.undash-cop.com/sitemap.xml

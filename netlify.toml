@@ -1,8 +1,109 @@
 [build]
-  publish = "."
+  command = "npm run build"
+  publish = ".next"
 
 [build.environment]
   NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/about.html"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/about/"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/services.html"
+  to = "/services"
+  status = 301
+
+[[redirects]]
+  from = "/services/"
+  to = "/services"
+  status = 301
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
+
+[[redirects]]
+  from = "/contact/"
+  to = "/contact"
+  status = 301
+
+[[redirects]]
+  from = "/services/:slug/"
+  to = "/services/:slug"
+  status = 301
+
+[[redirects]]
+  from = "/brands/"
+  to = "/brands"
+  status = 301
+
+[[redirects]]
+  from = "/brands/:slug/"
+  to = "/brands/:slug"
+  status = 301
+
+[[redirects]]
+  from = "/guides/"
+  to = "/guides"
+  status = 301
+
+[[redirects]]
+  from = "/guides/:slug/"
+  to = "/guides/:slug"
+  status = 301
+
+[[redirects]]
+  from = "/faq/"
+  to = "/faq"
+  status = 301
+
+[[redirects]]
+  from = "/organisations/"
+  to = "/organisations"
+  status = 301
+
+[[redirects]]
+  from = "/hoskote/"
+  to = "/hoskote"
+  status = 301
+
+[[redirects]]
+  from = "/laptop-repair/"
+  to = "/laptop-repair"
+  status = 301
+
+[[redirects]]
+  from = "/desktop-repair/"
+  to = "/desktop-repair"
+  status = 301
+
+[[redirects]]
+  from = "/computer-repair/"
+  to = "/computer-repair"
+  status = 301
+
+[[redirects]]
+  from = "/seasonal-offer/"
+  to = "/seasonal-offer"
+  status = 301
+
+[[redirects]]
+  from = "/hours/"
+  to = "/hours"
+  status = 301
+
+[[redirects]]
+  from = "/before-you-visit/"
+  to = "/before-you-visit"
+  status = 301
 
 [[redirects]]
   from = "/feedback"
@@ -66,5 +167,5 @@
 
 [[redirects]]
   from = "/mail.php"
-  to = "/contact.html"
+  to = "/contact"
   status = 301
